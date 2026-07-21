@@ -1,0 +1,57 @@
+# ===========================
+#  Root .gitignore
+#  Covers backend + frontend
+# ===========================
+
+# ── Node / npm ──────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+pnpm-lock.yaml
+.yarn/
+
+# ── Environment & secrets ───
+.env
+.env.*
+!.env.example          # keep the example template
+*.pem
+*.key
+*.p12
+
+# ── Backend specific ────────
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/logs/
+backend/*.log
+
+# ── Frontend (Next.js) ──────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# ── OS & editor files ───────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/settings.json    # keep shared vscode settings if any
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Misc ────────────────────
+.vercel
+.netlify
+*.local
+dist/
+build/
+coverage/
+.cache/
